@@ -1,6 +1,6 @@
 # UL-ADR Decision Register
 
-This register indexes decisions accepted by the Project Owner in project discussions. Formal individual ADR documents are to be recorded progressively. This register does not claim that those full records have already been created.
+This register indexes decisions accepted by the Project Owner in project discussions. Formal individual ADR documents are to be recorded progressively. This register does not claim that those full records have already been created. Formal records have been recorded for UL-ADR-0013 and UL-ADR-0024 (Accepted 2026-11-30); the remaining entries are owner-approved directions without formal records.
 
 | ID | Decision area | Accepted direction |
 |---|---|---|
@@ -16,7 +16,7 @@ This register indexes decisions accepted by the Project Owner in project discuss
 | UL-ADR-0010 | Database | PostgreSQL |
 | UL-ADR-0011 | Data access | Prisma ORM and controlled versioned migrations |
 | UL-ADR-0012 | Backend | NestJS with initial Express adapter |
-| UL-ADR-0013 | Frontend framework | Next.js, React, TypeScript, App Router, hybrid rendering |
+| UL-ADR-0013 | Frontend framework | Next.js, React, TypeScript, App Router, hybrid rendering. Formal record: [UL-ADR-0013](UL-ADR-0013.md), Accepted 2026-11-30 |
 | UL-ADR-0014 | API | REST, OpenAPI, initial version prefix /api/v1 |
 | UL-ADR-0015 | Authentication | Centralized credentials and secure server-managed sessions; privileged platform-admin MFA |
 | UL-ADR-0016 | Authorization | Hybrid RBAC and ABAC; default-deny and server-side enforcement |
@@ -27,7 +27,7 @@ This register indexes decisions accepted by the Project Owner in project discuss
 | UL-ADR-0021 | Academic policy | Configurable institution-scoped academic rules and versioned grading policy |
 | UL-ADR-0022 | Finance | Configurable institution-scoped fees, billing, ledger, and controlled adjustments |
 | UL-ADR-0023 | Exams/results | Controlled, auditable examination and results lifecycle |
-| UL-ADR-0024 | Repository | Monorepo organized into applications, packages, docs, infrastructure, and scripts |
+| UL-ADR-0024 | Repository | Monorepo organized into applications, packages, docs, infrastructure, and scripts. Formal record: [UL-ADR-0024](UL-ADR-0024.md), Accepted 2026-11-30 |
 | UL-ADR-0025 | Branching/review | Protected primary branch, isolated branches, review, owner-controlled merge |
 | UL-ADR-0026 | Dependencies | Reproducible, controlled dependencies and tooling |
 | UL-ADR-0027 | Testing | Risk-based testing with emphasis on security and critical business rules |
